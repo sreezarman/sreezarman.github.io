@@ -9,6 +9,8 @@ const SITE = 'https://sreezarman.github.io';
 const CAL = 'https://calendly.com/sreezarman/free-30-min-google-ads-account-scan';
 const CONTACT = process.env.SITE_CONTACT || ''; // set by the site owner; email links are dropped when empty
 const LINKEDIN = 'https://www.linkedin.com/in/arman01/';
+const RECS = 'https://www.linkedin.com/in/arman01/details/recommendations/';
+const HIDE_WORKFLOWS = true; // AI Workflows page is hidden until its forms are connected
 const UPWORK = 'https://www.upwork.com/freelancers/~01d7b6cf6fdaa5513d';
 const HEADSHOT = '/assets/img/arman.jpg';
 const IMAGES = JSON.parse(fs.readFileSync(path.join(__dirname, 'images.json'), 'utf8'));
@@ -106,6 +108,7 @@ function transform(html, script, board, imgs) {
       const label = (a.getAttribute('aria-label') || a.textContent).trim();
       const ext = (u) => { a.setAttribute('href', u); a.setAttribute('target', '_blank'); a.setAttribute('rel', 'noopener'); };
       if (/^Email/i.test(label)) { if (CONTACT) a.setAttribute('href', 'mailto:' + CONTACT); else a.remove(); }
+      else if (/Read on LinkedIn/i.test(label)) ext(RECS);
       else if (/LinkedIn/i.test(label)) ext(LINKEDIN);
       else if (/Upwork/i.test(label)) ext(UPWORK);
       else if (/^Privacy$/i.test(label)) a.remove();
@@ -140,6 +143,14 @@ function transform(html, script, board, imgs) {
     slot.replaceWith(el);
   });
 
+  if (HIDE_WORKFLOWS) {
+    doc.querySelectorAll('section').forEach((sec) => {
+      const h = sec.querySelector('h2');
+      if (h && /workflows/i.test(h.textContent) && sec.querySelector('a[href="/ai-workflows/"]')) sec.remove();
+    });
+    doc.querySelectorAll('a[href="/ai-workflows/"]').forEach((a) => a.remove());
+    doc.querySelectorAll('.faq').forEach((f) => { if (/free AI workflows/i.test(f.textContent)) f.remove(); });
+  }
   // drop screenshot sections left without any figure
   doc.querySelectorAll('section').forEach((sec) => {
     const h = sec.querySelector('h2');
@@ -216,7 +227,7 @@ const pages = [
   { boards: ['Main', 'Home-2'], route: '/', scriptFrom: 'Home-2' },
   { boards: ['Services'], route: '/services/' },
   { boards: ['Results'], route: '/results/' },
-  { boards: ['AI-Workflows'], route: '/ai-workflows/' },
+  ...(HIDE_WORKFLOWS ? [] : [{ boards: ['AI-Workflows'], route: '/ai-workflows/' }]),
   { boards: ['About'], route: '/about/' },
   { boards: ['Book'], route: '/book/', extraHead: '<script src="https://assets.calendly.com/assets/external/widget.js" async></script>\n' },
   ...Object.entries(CASES).map(([b, slug]) => ({ boards: [b], route: `/projects/${slug}/` })),
