@@ -1,0 +1,7 @@
+{
+  "name": "arman-ali-site-build",
+  "private": true,
+  "description": "Turns the Claude Design boards in tools/design into the static site in /site",
+  "scripts": { "build": "node build.js ../site-build" },
+  "dependencies": { "jsdom": "^24.1.3" }
+}

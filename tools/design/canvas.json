@@ -1,0 +1,304 @@
+{
+ "v": 3,
+ "attachments": {},
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-08T17:15:00Z"
+ },
+ "title": "Arman Ali Personal Brand Website",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 6050,
+   "title": "Home 1/2 \u00b7 Hero to Authority",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Home-2.dc.html": {
+   "x": 0,
+   "y": 6170,
+   "w": 1440,
+   "h": 5550,
+   "title": "Home 2/2 \u00b7 Solution to Downsell",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Services.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 3500,
+   "title": "Services",
+   "expand": "fill"
+  },
+  "Results.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 4900,
+   "title": "Results, featured case open",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Results-Case-14x.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 4200,
+   "title": "Results, 14x ROAS case open",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "AI-Workflows.dc.html": {
+   "x": 6080,
+   "y": 0,
+   "w": 1440,
+   "h": 3150,
+   "title": "AI Workflows",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "About.dc.html": {
+   "x": 7600,
+   "y": 0,
+   "w": 1440,
+   "h": 3800,
+   "title": "About",
+   "expand": "fill"
+  },
+  "Book.dc.html": {
+   "x": 9120,
+   "y": 0,
+   "w": 1440,
+   "h": 1850,
+   "title": "Book a Scan",
+   "expand": "fill"
+  },
+  "Components.dc.html": {
+   "x": 10640,
+   "y": 0,
+   "w": 1440,
+   "h": 7100,
+   "title": "Component sheet"
+  },
+  "Case-88K-Tracking.dc.html": {
+   "x": 12160,
+   "y": 0,
+   "w": 1440,
+   "h": 4500,
+   "title": "Case: $88K server-side tracking",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Case-Medical-Scaling.dc.html": {
+   "x": 13680,
+   "y": 0,
+   "w": 1440,
+   "h": 5300,
+   "title": "Case: $61.8M healthcare portfolio",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Case-Event-Automation.dc.html": {
+   "x": 15200,
+   "y": 0,
+   "w": 1440,
+   "h": 4500,
+   "title": "Case: 5,000+ listings AI workflow",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Case-Retargeting-14x.dc.html": {
+   "x": 16720,
+   "y": 0,
+   "w": 1440,
+   "h": 4300,
+   "title": "Case: 14x email retargeting",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Case-Viral-Scaling.dc.html": {
+   "x": 18240,
+   "y": 0,
+   "w": 1440,
+   "h": 4300,
+   "title": "Case: $198K viral trend",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Case-Holiday-Campaign.dc.html": {
+   "x": 19760,
+   "y": 0,
+   "w": 1440,
+   "h": 4300,
+   "title": "Case: 4.4x holiday campaign",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Case-Event-Lead-Gen.dc.html": {
+   "x": 21280,
+   "y": 0,
+   "w": 1440,
+   "h": 4900,
+   "title": "Case: Event lead gen under $1",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Case-Real-Estate.dc.html": {
+   "x": 22800,
+   "y": 0,
+   "w": 1440,
+   "h": 4300,
+   "title": "Case: $39 CPA real estate",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Case-Looker-Dashboards.dc.html": {
+   "x": 24320,
+   "y": 0,
+   "w": 1440,
+   "h": 4500,
+   "title": "Case: Looker Studio dashboards",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Case-Shopify-Migration.dc.html": {
+   "x": 25840,
+   "y": 0,
+   "w": 1440,
+   "h": 4300,
+   "title": "Case: Shopify migration",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Home-Mobile.dc.html": {
+   "x": 0,
+   "y": 12180,
+   "w": 390,
+   "h": 6500,
+   "title": "Home 1/3, mobile"
+  },
+  "Home-Mobile-2.dc.html": {
+   "x": 0,
+   "y": 18800,
+   "w": 390,
+   "h": 5200,
+   "title": "Home 2/3, mobile"
+  },
+  "Home-Mobile-3.dc.html": {
+   "x": 0,
+   "y": 24120,
+   "w": 390,
+   "h": 4600,
+   "title": "Home 3/3, mobile",
+   "is_interactive": true
+  },
+  "Services-Mobile.dc.html": {
+   "x": 1520,
+   "y": 12180,
+   "w": 390,
+   "h": 5300,
+   "title": "Services, mobile"
+  },
+  "Results-Mobile.dc.html": {
+   "x": 3040,
+   "y": 12180,
+   "w": 390,
+   "h": 7900,
+   "title": "Results, mobile",
+   "is_interactive": true
+  },
+  "AI-Workflows-Mobile.dc.html": {
+   "x": 6080,
+   "y": 12180,
+   "w": 390,
+   "h": 5000,
+   "title": "AI Workflows, mobile",
+   "is_interactive": true
+  },
+  "About-Mobile.dc.html": {
+   "x": 7600,
+   "y": 12180,
+   "w": 390,
+   "h": 5350,
+   "title": "About, mobile"
+  },
+  "Book-Mobile.dc.html": {
+   "x": 9120,
+   "y": 12180,
+   "w": 390,
+   "h": 2650,
+   "title": "Book a Scan, mobile"
+  },
+  "Case-88K-Tracking-Mobile.dc.html": {
+   "x": 12160,
+   "y": 12180,
+   "w": 390,
+   "h": 6600,
+   "title": "Case study: $88K tracking, mobile",
+   "is_interactive": true
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Home-2.dc.html",
+  "Services.dc.html",
+  "Results.dc.html",
+  "Results-Case-14x.dc.html",
+  "AI-Workflows.dc.html",
+  "About.dc.html",
+  "Book.dc.html",
+  "Components.dc.html",
+  "Case-88K-Tracking.dc.html",
+  "Case-Medical-Scaling.dc.html",
+  "Case-Event-Automation.dc.html",
+  "Case-Retargeting-14x.dc.html",
+  "Case-Viral-Scaling.dc.html",
+  "Case-Holiday-Campaign.dc.html",
+  "Case-Event-Lead-Gen.dc.html",
+  "Case-Real-Estate.dc.html",
+  "Case-Looker-Dashboards.dc.html",
+  "Case-Shopify-Migration.dc.html",
+  "Home-Mobile.dc.html",
+  "Home-Mobile-2.dc.html",
+  "Home-Mobile-3.dc.html",
+  "Services-Mobile.dc.html",
+  "Results-Mobile.dc.html",
+  "AI-Workflows-Mobile.dc.html",
+  "About-Mobile.dc.html",
+  "Book-Mobile.dc.html",
+  "Case-88K-Tracking-Mobile.dc.html"
+ ],
+ "notes": {
+  "desk": {
+   "x": 0,
+   "y": -300,
+   "text": "Desktop \u00b7 1440px",
+   "kind": "title1",
+   "maxW": 8000,
+   "w": 240
+  },
+  "mob": {
+   "x": 0,
+   "y": 11880,
+   "text": "Mobile \u00b7 390px",
+   "kind": "title1",
+   "maxW": 8000,
+   "w": 240
+  },
+  "cases": {
+   "x": 12160,
+   "y": -300,
+   "text": "Case study pages",
+   "kind": "title1",
+   "maxW": 8000
+  }
+ },
+ "designSystems": []
+}
