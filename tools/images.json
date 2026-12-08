@@ -1,12 +1,111 @@
 {
-  "Case-88K-Tracking": [{"src": "/assets/img/cases/tracking-ltv-cac.webp"}],
-  "Case-Medical-Scaling": [{"src": "/assets/img/cases/medical-overview.webp"}, {"src": "/assets/img/cases/medical-locations.webp"}],
-  "Case-Event-Automation": [{"src": "/assets/img/cases/automation-miami.webp", "fit": "cover"}, {"src": "/assets/img/cases/automation-la.webp", "fit": "cover"}],
-  "Case-Retargeting-14x": [],
-  "Case-Viral-Scaling": [],
-  "Case-Holiday-Campaign": [{"src": "/assets/img/cases/holiday-google.webp"}, {"src": "/assets/img/cases/holiday-meta.webp"}],
-  "Case-Event-Lead-Gen": [{"src": "/assets/img/cases/leadgen-la.webp"}, {"src": "/assets/img/cases/leadgen-atlanta.webp"}, {"src": "/assets/img/cases/leadgen-adsets.webp"}],
-  "Case-Real-Estate": [{"src": "/assets/img/cases/realestate-performance.webp"}, {"src": "/assets/img/cases/realestate-devices.webp"}, {"src": "/assets/img/cases/realestate-keywords-ads.webp"}],
-  "Case-Looker-Dashboards": [{"src": "/assets/img/cases/dash-sameday.webp", "fit": "cover"}, {"src": "/assets/img/cases/dash-breathe.webp", "fit": "cover"}, {"src": "/assets/img/cases/dash-paid-media.webp"}, {"src": "/assets/img/cases/dash-shopify.webp", "fit": "cover"}, null, {"src": "/assets/img/cases/dash-tableau-ops.webp"}, {"src": "/assets/img/cases/dash-tableau-rebates.webp"}, {"src": "/assets/img/cases/dash-franchise-bi.webp"}],
-  "Case-Shopify-Migration": [{"src": "/assets/img/cases/shopify-ninety-percent.webp", "fit": "cover"}]
+ "Case-88K-Tracking": [
+  {
+   "src": "/assets/img/cases/tracking-ltv-cac.webp",
+   "w": 1260
+  }
+ ],
+ "Case-Medical-Scaling": [
+  {
+   "src": "/assets/img/cases/medical-overview.webp",
+   "w": 1010
+  },
+  {
+   "src": "/assets/img/cases/medical-locations.webp",
+   "w": 489
+  }
+ ],
+ "Case-Event-Automation": [
+  {
+   "src": "/assets/img/cases/automation-miami.webp",
+   "fit": "cover",
+   "w": 1414
+  },
+  {
+   "src": "/assets/img/cases/automation-la.webp",
+   "fit": "cover",
+   "w": 1260
+  }
+ ],
+ "Case-Retargeting-14x": [],
+ "Case-Viral-Scaling": [],
+ "Case-Holiday-Campaign": [
+  {
+   "src": "/assets/img/cases/holiday-google.webp",
+   "w": 525
+  },
+  {
+   "src": "/assets/img/cases/holiday-meta.webp",
+   "w": 1600
+  }
+ ],
+ "Case-Event-Lead-Gen": [
+  {
+   "src": "/assets/img/cases/leadgen-la.webp",
+   "w": 1340
+  },
+  {
+   "src": "/assets/img/cases/leadgen-atlanta.webp",
+   "w": 1340
+  },
+  {
+   "src": "/assets/img/cases/leadgen-adsets.webp",
+   "w": 1600
+  }
+ ],
+ "Case-Real-Estate": [
+  {
+   "src": "/assets/img/cases/realestate-performance.webp",
+   "w": 995
+  },
+  {
+   "src": "/assets/img/cases/realestate-devices.webp",
+   "w": 755
+  },
+  {
+   "src": "/assets/img/cases/realestate-keywords-ads.webp",
+   "w": 814
+  }
+ ],
+ "Case-Looker-Dashboards": [
+  {
+   "src": "/assets/img/cases/dash-sameday.webp",
+   "fit": "cover",
+   "w": 1600
+  },
+  {
+   "src": "/assets/img/cases/dash-breathe.webp",
+   "fit": "cover",
+   "w": 1600
+  },
+  {
+   "src": "/assets/img/cases/dash-paid-media.webp",
+   "w": 1366
+  },
+  {
+   "src": "/assets/img/cases/dash-shopify.webp",
+   "fit": "cover",
+   "w": 1474
+  },
+  null,
+  {
+   "src": "/assets/img/cases/dash-tableau-ops.webp",
+   "w": 893
+  },
+  {
+   "src": "/assets/img/cases/dash-tableau-rebates.webp",
+   "w": 1450
+  },
+  {
+   "src": "/assets/img/cases/dash-franchise-bi.webp",
+   "w": 1600
+  }
+ ],
+ "Case-Shopify-Migration": [
+  {
+   "src": "/assets/img/cases/shopify-ninety-percent.webp",
+   "fit": "cover",
+   "w": 1600
+  }
+ ]
 }

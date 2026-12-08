@@ -138,7 +138,7 @@ function transform(html, script, board, imgs) {
     el.className = 'shotimg';
     let st = slot.getAttribute('style').replace(/display:\s*flex;?/, '');
     if (img.fit === 'cover') st += ';object-fit:cover;object-position:top center';
-    else st = st.replace(/aspect-ratio:[^;]*;?/, '') + ';height:auto';
+    else st = st.replace(/aspect-ratio:[^;]*;?/, '') + ';height:auto' + (img.w ? `;max-width:${img.w}px;margin:0 auto` : '');
     el.setAttribute('style', st + ';display:block');
     slot.replaceWith(el);
   });
