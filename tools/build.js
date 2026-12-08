@@ -5,7 +5,7 @@ const { JSDOM } = require('jsdom');
 
 const DESIGN = path.join(__dirname, 'design');
 const OUT = process.argv[2] || path.join(__dirname, '..', 'site-build');
-const SITE = 'https://sreezarman.github.io';
+const SITE = 'https://arman-ali.github.io';
 const CAL = 'https://calendly.com/sreezarman/free-30-min-google-ads-account-scan';
 const CONTACT = process.env.SITE_CONTACT || ''; // set by the site owner; email links are dropped when empty
 const LINKEDIN = 'https://www.linkedin.com/in/arman01/';
